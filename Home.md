@@ -14,4 +14,5 @@ Wire the circuit as shown in the diagram.
 
 **Software**
 Depending on if you want to use only BYLNK or both BLynk and google home flash the respective code onto the esp board.
+
 **BYLNK SETUP**
