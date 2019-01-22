@@ -15,6 +15,7 @@ Wire the circuit as shown in the diagram.
 **Software**
 
 [BLYNK SETUP](https://github.com/saiashish90/IOT/wiki/BLYNK-Setup)
+
 [Google Assistant Setup](https://github.com/saiashish90/IOT/wiki/Google-Assistant-Setup)
 
 Depending on if you want to use only BYLNK or both BLynk and google home flash the respective code onto the esp board after entering your wifi credentials and the BLYNK AUTH token.
