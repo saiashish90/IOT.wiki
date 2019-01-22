@@ -13,6 +13,8 @@ As for the amperage, you will need a power supply capable of pushing out (number
 Wire the circuit as shown in the diagram.
 
 **Software**
-Depending on if you want to use only BYLNK or both BLynk and google home flash the respective code onto the esp board.
 
-**BYLNK SETUP**
+[BLYNK SETUP](https://github.com/saiashish90/IOT/wiki/BLYNK-Setup)
+
+Depending on if you want to use only BYLNK or both BLynk and google home flash the respective code onto the esp board after entering your wifi credentials and the BLYNK AUTH token.
+
